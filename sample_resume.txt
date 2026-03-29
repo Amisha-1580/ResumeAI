@@ -1,0 +1,22 @@
+John Doe
+Email: john.doe@example.com
+Phone: (123) 456-7890
+
+Summary
+Experienced Software Engineer with a passion for building scalable web applications. Strong background in modern web technologies and building AI-powered tools.
+
+Skills
+Python, Javascript, React, SQL, HTML, CSS, Next.js, FastAPI, Machine Learning, Data Analysis, Docker, AWS, Git
+
+Experience
+Senior Software Engineer at Tech Corp (2020 - Present)
+- Developed responsive web applications using React and Node.js.
+- Deployed microservices on AWS and managed containers with Docker.
+- Implemented Agile methodologies to streamline the development lifecycle.
+
+Software Engineer Intern at Web Solutions (2018 - 2020)
+- Assisted in building APIs with Python and Flask.
+- Maintained legacy databases and optimized SQL queries.
+
+Education
+Bachelor of Science in Computer Science, State University (2014-2018)

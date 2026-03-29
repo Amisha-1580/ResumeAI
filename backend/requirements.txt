@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+alembic
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+spacy
+nltk
+scikit-learn
+python-multipart
+python-dotenv
+PyPDF2
+python-docx
+httpx
